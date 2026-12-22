@@ -1,0 +1,1184 @@
+[
+  {
+    "code": "VN",
+    "name": "Việt Nam",
+    "nameEn": "Vietnam",
+    "nationalityEn": "Vietnamese"
+  },
+  {
+    "code": "SA",
+    "name": "Ả Rập Xê Út",
+    "nameEn": "Saudi Arabia",
+    "nationalityEn": "Saudi"
+  },
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "nameEn": "Afghanistan",
+    "nationalityEn": "Afghan"
+  },
+  {
+    "code": "EG",
+    "name": "Ai Cập",
+    "nameEn": "Egypt",
+    "nationalityEn": "Egyptian"
+  },
+  {
+    "code": "IN",
+    "name": "Ấn Độ",
+    "nameEn": "India",
+    "nationalityEn": "Indian"
+  },
+  {
+    "code": "AL",
+    "name": "An-ba-ni",
+    "nameEn": "Albania",
+    "nationalityEn": "Albanian"
+  },
+  {
+    "code": "DZ",
+    "name": "An-giê-ri",
+    "nameEn": "Algeria",
+    "nationalityEn": "Algerian"
+  },
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "nameEn": "Andorra",
+    "nationalityEn": "Andorran"
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "nameEn": "Angola",
+    "nationalityEn": "Angolan"
+  },
+  {
+    "code": "AG",
+    "name": "Antigua và Barbuda",
+    "nameEn": "Antigua and Barbuda",
+    "nationalityEn": "Antiguan or Barbudan"
+  },
+  {
+    "code": "AT",
+    "name": "Áo",
+    "nameEn": "Austria",
+    "nationalityEn": "Austrian"
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "nameEn": "Argentina",
+    "nationalityEn": "Argentine"
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "nameEn": "Armenia",
+    "nationalityEn": "Armenian"
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "nameEn": "Azerbaijan",
+    "nationalityEn": "Azerbaijani"
+  },
+  {
+    "code": "PL",
+    "name": "Ba Lan",
+    "nameEn": "Poland",
+    "nationalityEn": "Polish"
+  },
+  {
+    "code": "MK",
+    "name": "Bắc Macedonia",
+    "nameEn": "North Macedonia",
+    "nationalityEn": "Macedonian"
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "nameEn": "Bahamas",
+    "nationalityEn": "Bahamian"
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "nameEn": "Bahrain",
+    "nationalityEn": "Bahraini"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "nameEn": "Bangladesh",
+    "nationalityEn": "Bangladeshi"
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "nameEn": "Barbados",
+    "nationalityEn": "Barbadian"
+  },
+  {
+    "code": "BJ",
+    "name": "Bê-nin",
+    "nameEn": "Benin",
+    "nationalityEn": "Beninese"
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "nameEn": "Belarus",
+    "nationalityEn": "Belarusian"
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "nameEn": "Belize",
+    "nationalityEn": "Belizean"
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "nameEn": "Bhutan",
+    "nationalityEn": "Bhutanese"
+  },
+  {
+    "code": "BE",
+    "name": "Bỉ",
+    "nameEn": "Belgium",
+    "nationalityEn": "Belgian"
+  },
+  {
+    "code": "CI",
+    "name": "Bờ Biển Ngà",
+    "nameEn": "Côte d'Ivoire",
+    "nationalityEn": "Ivorian"
+  },
+  {
+    "code": "PT",
+    "name": "Bồ Đào Nha",
+    "nameEn": "Portugal",
+    "nationalityEn": "Portuguese"
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "nameEn": "Bolivia",
+    "nationalityEn": "Bolivian"
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia và Herzegovina",
+    "nameEn": "Bosnia and Herzegovina",
+    "nationalityEn": "Bosnian or Herzegovinian"
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "nameEn": "Botswana",
+    "nationalityEn": "Botswanan"
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "nameEn": "Brazil",
+    "nationalityEn": "Brazilian"
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "nameEn": "Brunei",
+    "nationalityEn": "Bruneian"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "nameEn": "Bulgaria",
+    "nationalityEn": "Bulgarian"
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "nameEn": "Burkina Faso",
+    "nationalityEn": "Burkinabe"
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "nameEn": "Burundi",
+    "nationalityEn": "Burundian"
+  },
+  {
+    "code": "CV",
+    "name": "Cabo Verde",
+    "nameEn": "Cabo Verde",
+    "nationalityEn": "Cabo Verdean"
+  },
+  {
+    "code": "AE",
+    "name": "Các Tiểu vương quốc Ả Rập Thống nhất",
+    "nameEn": "United Arab Emirates",
+    "nationalityEn": "Emirati"
+  },
+  {
+    "code": "CM",
+    "name": "Cameroon",
+    "nameEn": "Cameroon",
+    "nationalityEn": "Cameroonian"
+  },
+  {
+    "code": "KH",
+    "name": "Campuchia",
+    "nameEn": "Cambodia",
+    "nationalityEn": "Cambodian"
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "nameEn": "Canada",
+    "nationalityEn": "Canadian"
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "nameEn": "Chad",
+    "nationalityEn": "Chadian"
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "nameEn": "Chile",
+    "nationalityEn": "Chilean"
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "nameEn": "Colombia",
+    "nationalityEn": "Colombian"
+  },
+  {
+    "code": "KM",
+    "name": "Comoros",
+    "nameEn": "Comoros",
+    "nationalityEn": "Comoran"
+  },
+  {
+    "code": "CG",
+    "name": "Cộng hòa Congo",
+    "nameEn": "Republic of the Congo",
+    "nationalityEn": "Congolese"
+  },
+  {
+    "code": "CD",
+    "name": "Cộng hòa Dân chủ Congo",
+    "nameEn": "Democratic Republic of the Congo",
+    "nationalityEn": "Congolese"
+  },
+  {
+    "code": "DO",
+    "name": "Cộng hòa Dominica",
+    "nameEn": "Dominican Republic",
+    "nationalityEn": "Dominican"
+  },
+  {
+    "code": "CZ",
+    "name": "Cộng hòa Séc",
+    "nameEn": "Czechia",
+    "nationalityEn": "Czech"
+  },
+  {
+    "code": "CF",
+    "name": "Cộng hòa Trung Phi",
+    "nameEn": "Central African Republic",
+    "nationalityEn": "Central African"
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "nameEn": "Costa Rica",
+    "nationalityEn": "Costa Rican"
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "nameEn": "Croatia",
+    "nationalityEn": "Croatian"
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "nameEn": "Cuba",
+    "nationalityEn": "Cuban"
+  },
+  {
+    "code": "TW",
+    "name": "Đài Loan",
+    "nameEn": "Taiwan",
+    "nationalityEn": "Taiwanese"
+  },
+  {
+    "code": "DK",
+    "name": "Đan Mạch",
+    "nameEn": "Denmark",
+    "nationalityEn": "Danish"
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "nameEn": "Djibouti",
+    "nationalityEn": "Djiboutian"
+  },
+  {
+    "code": "DM",
+    "name": "Dominica",
+    "nameEn": "Dominica",
+    "nationalityEn": "Dominican"
+  },
+  {
+    "code": "DE",
+    "name": "Đức",
+    "nameEn": "Germany",
+    "nationalityEn": "German"
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "nameEn": "Ecuador",
+    "nationalityEn": "Ecuadorian"
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "nameEn": "El Salvador",
+    "nationalityEn": "Salvadoran"
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "nameEn": "Eritrea",
+    "nationalityEn": "Eritrean"
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "nameEn": "Estonia",
+    "nationalityEn": "Estonian"
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "nameEn": "Eswatini",
+    "nationalityEn": "Swazi"
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "nameEn": "Ethiopia",
+    "nationalityEn": "Ethiopian"
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "nameEn": "Fiji",
+    "nationalityEn": "Fijian"
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "nameEn": "Gabon",
+    "nationalityEn": "Gabonese"
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "nameEn": "Gambia",
+    "nationalityEn": "Gambian"
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "nameEn": "Georgia",
+    "nationalityEn": "Georgian"
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "nameEn": "Ghana",
+    "nationalityEn": "Ghanaian"
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "nameEn": "Grenada",
+    "nationalityEn": "Grenadian"
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "nameEn": "Guatemala",
+    "nationalityEn": "Guatemalan"
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "nameEn": "Guinea",
+    "nationalityEn": "Guinean"
+  },
+  {
+    "code": "GQ",
+    "name": "Guinea Xích Đạo",
+    "nameEn": "Equatorial Guinea",
+    "nationalityEn": "Equatorial Guinean"
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "nameEn": "Guinea-Bissau",
+    "nationalityEn": "Bissau-Guinean"
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "nameEn": "Guyana",
+    "nationalityEn": "Guyanese"
+  },
+  {
+    "code": "NL",
+    "name": "Hà Lan",
+    "nameEn": "Netherlands",
+    "nationalityEn": "Dutch"
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "nameEn": "Haiti",
+    "nationalityEn": "Haitian"
+  },
+  {
+    "code": "KR",
+    "name": "Hàn Quốc",
+    "nameEn": "South Korea",
+    "nationalityEn": "South Korean"
+  },
+  {
+    "code": "US",
+    "name": "Hoa Kỳ",
+    "nameEn": "United States",
+    "nationalityEn": "American"
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "nameEn": "Honduras",
+    "nationalityEn": "Honduran"
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "nameEn": "Hungary",
+    "nationalityEn": "Hungarian"
+  },
+  {
+    "code": "GR",
+    "name": "Hy Lạp",
+    "nameEn": "Greece",
+    "nationalityEn": "Greek"
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "nameEn": "Iceland",
+    "nationalityEn": "Icelandic"
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "nameEn": "Indonesia",
+    "nationalityEn": "Indonesian"
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "nameEn": "Iran",
+    "nationalityEn": "Iranian"
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "nameEn": "Iraq",
+    "nationalityEn": "Iraqi"
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "nameEn": "Ireland",
+    "nationalityEn": "Irish"
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "nameEn": "Israel",
+    "nationalityEn": "Israeli"
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "nameEn": "Jamaica",
+    "nationalityEn": "Jamaican"
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "nameEn": "Jordan",
+    "nationalityEn": "Jordanian"
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "nameEn": "Kazakhstan",
+    "nationalityEn": "Kazakhstani"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "nameEn": "Kenya",
+    "nationalityEn": "Kenyan"
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "nameEn": "Kiribati",
+    "nationalityEn": "I-Kiribati"
+  },
+  {
+    "code": "XK",
+    "name": "Kosovo",
+    "nameEn": "Kosovo",
+    "nationalityEn": "Kosovar"
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "nameEn": "Kuwait",
+    "nationalityEn": "Kuwaiti"
+  },
+  {
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "nameEn": "Kyrgyzstan",
+    "nationalityEn": "Kyrgyz"
+  },
+  {
+    "code": "LA",
+    "name": "Lào",
+    "nameEn": "Laos",
+    "nationalityEn": "Laotian"
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "nameEn": "Latvia",
+    "nationalityEn": "Latvian"
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "nameEn": "Lesotho",
+    "nationalityEn": "Basotho"
+  },
+  {
+    "code": "LB",
+    "name": "Li-băng",
+    "nameEn": "Lebanon",
+    "nationalityEn": "Lebanese"
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "nameEn": "Liberia",
+    "nationalityEn": "Liberian"
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "nameEn": "Libya",
+    "nationalityEn": "Libyan"
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "nameEn": "Liechtenstein",
+    "nationalityEn": "Liechtensteiner"
+  },
+  {
+    "code": "LT",
+    "name": "Litva",
+    "nameEn": "Lithuania",
+    "nationalityEn": "Lithuanian"
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "nameEn": "Luxembourg",
+    "nationalityEn": "Luxembourger"
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "nameEn": "Madagascar",
+    "nationalityEn": "Malagasy"
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "nameEn": "Malawi",
+    "nationalityEn": "Malawian"
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "nameEn": "Malaysia",
+    "nationalityEn": "Malaysian"
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "nameEn": "Maldives",
+    "nationalityEn": "Maldivian"
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "nameEn": "Mali",
+    "nationalityEn": "Malian"
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "nameEn": "Malta",
+    "nationalityEn": "Maltese"
+  },
+  {
+    "code": "MA",
+    "name": "Maroc",
+    "nameEn": "Morocco",
+    "nationalityEn": "Moroccan"
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "nameEn": "Mauritania",
+    "nationalityEn": "Mauritanian"
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "nameEn": "Mauritius",
+    "nationalityEn": "Mauritian"
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "nameEn": "Mexico",
+    "nationalityEn": "Mexican"
+  },
+  {
+    "code": "FM",
+    "name": "Micronesia",
+    "nameEn": "Micronesia",
+    "nationalityEn": "Micronesian"
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "nameEn": "Moldova",
+    "nationalityEn": "Moldovan"
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "nameEn": "Monaco",
+    "nationalityEn": "Monegasque"
+  },
+  {
+    "code": "MN",
+    "name": "Mông Cổ",
+    "nameEn": "Mongolia",
+    "nationalityEn": "Mongolian"
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "nameEn": "Montenegro",
+    "nationalityEn": "Montenegrin"
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "nameEn": "Mozambique",
+    "nationalityEn": "Mozambican"
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "nameEn": "Myanmar",
+    "nationalityEn": "Burmese"
+  },
+  {
+    "code": "NO",
+    "name": "Na Uy",
+    "nameEn": "Norway",
+    "nationalityEn": "Norwegian"
+  },
+  {
+    "code": "ZA",
+    "name": "Nam Phi",
+    "nameEn": "South Africa",
+    "nationalityEn": "South African"
+  },
+  {
+    "code": "SS",
+    "name": "Nam Sudan",
+    "nameEn": "South Sudan",
+    "nationalityEn": "South Sudanese"
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "nameEn": "Namibia",
+    "nationalityEn": "Namibian"
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "nameEn": "Nauru",
+    "nationalityEn": "Nauruan"
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "nameEn": "Nepal",
+    "nationalityEn": "Nepali"
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "nameEn": "New Zealand",
+    "nationalityEn": "New Zealander"
+  },
+  {
+    "code": "RU",
+    "name": "Nga",
+    "nameEn": "Russia",
+    "nationalityEn": "Russian"
+  },
+  {
+    "code": "JP",
+    "name": "Nhật Bản",
+    "nameEn": "Japan",
+    "nationalityEn": "Japanese"
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "nameEn": "Nicaragua",
+    "nationalityEn": "Nicaraguan"
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "nameEn": "Niger",
+    "nationalityEn": "Nigerien"
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "nameEn": "Nigeria",
+    "nationalityEn": "Nigerian"
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "nameEn": "Oman",
+    "nationalityEn": "Omani"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "nameEn": "Pakistan",
+    "nationalityEn": "Pakistani"
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "nameEn": "Palau",
+    "nationalityEn": "Palauan"
+  },
+  {
+    "code": "PS",
+    "name": "Palestine",
+    "nameEn": "Palestine",
+    "nationalityEn": "Palestinian"
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "nameEn": "Panama",
+    "nationalityEn": "Panamanian"
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "nameEn": "Papua New Guinea",
+    "nationalityEn": "Papua New Guinean"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "nameEn": "Paraguay",
+    "nationalityEn": "Paraguayan"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "nameEn": "Peru",
+    "nationalityEn": "Peruvian"
+  },
+  {
+    "code": "FI",
+    "name": "Phần Lan",
+    "nameEn": "Finland",
+    "nationalityEn": "Finnish"
+  },
+  {
+    "code": "FR",
+    "name": "Pháp",
+    "nameEn": "France",
+    "nationalityEn": "French"
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "nameEn": "Philippines",
+    "nationalityEn": "Filipino"
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "nameEn": "Qatar",
+    "nationalityEn": "Qatari"
+  },
+  {
+    "code": "MH",
+    "name": "Quần đảo Marshall",
+    "nameEn": "Marshall Islands",
+    "nationalityEn": "Marshallese"
+  },
+  {
+    "code": "SB",
+    "name": "Quần đảo Solomon",
+    "nameEn": "Solomon Islands",
+    "nationalityEn": "Solomon Islander"
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "nameEn": "Romania",
+    "nationalityEn": "Romanian"
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "nameEn": "Rwanda",
+    "nationalityEn": "Rwandan"
+  },
+  {
+    "code": "KN",
+    "name": "Saint Kitts và Nevis",
+    "nameEn": "Saint Kitts and Nevis",
+    "nationalityEn": "Kittitian or Nevisian"
+  },
+  {
+    "code": "LC",
+    "name": "Saint Lucia",
+    "nameEn": "Saint Lucia",
+    "nationalityEn": "Saint Lucian"
+  },
+  {
+    "code": "VC",
+    "name": "Saint Vincent và Grenadines",
+    "nameEn": "Saint Vincent and the Grenadines",
+    "nationalityEn": "Vincentian"
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "nameEn": "Samoa",
+    "nationalityEn": "Samoan"
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "nameEn": "San Marino",
+    "nationalityEn": "Sammarinese"
+  },
+  {
+    "code": "ST",
+    "name": "São Tomé và Príncipe",
+    "nameEn": "São Tomé and Príncipe",
+    "nationalityEn": "Santomean"
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "nameEn": "Senegal",
+    "nationalityEn": "Senegalese"
+  },
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "nameEn": "Serbia",
+    "nationalityEn": "Serbian"
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "nameEn": "Seychelles",
+    "nationalityEn": "Seychellois"
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "nameEn": "Sierra Leone",
+    "nationalityEn": "Sierra Leonean"
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "nameEn": "Singapore",
+    "nationalityEn": "Singaporean"
+  },
+  {
+    "code": "CY",
+    "name": "Síp",
+    "nameEn": "Cyprus",
+    "nationalityEn": "Cypriot"
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "nameEn": "Slovakia",
+    "nationalityEn": "Slovak"
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "nameEn": "Slovenia",
+    "nationalityEn": "Slovenian"
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "nameEn": "Somalia",
+    "nationalityEn": "Somali"
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "nameEn": "Sri Lanka",
+    "nationalityEn": "Sri Lankan"
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "nameEn": "Sudan",
+    "nationalityEn": "Sudanese"
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "nameEn": "Suriname",
+    "nationalityEn": "Surinamese"
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "nameEn": "Syria",
+    "nationalityEn": "Syrian"
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "nameEn": "Tajikistan",
+    "nationalityEn": "Tajik"
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzania",
+    "nameEn": "Tanzania",
+    "nationalityEn": "Tanzanian"
+  },
+  {
+    "code": "ES",
+    "name": "Tây Ban Nha",
+    "nameEn": "Spain",
+    "nationalityEn": "Spanish"
+  },
+  {
+    "code": "TH",
+    "name": "Thái Lan",
+    "nameEn": "Thailand",
+    "nationalityEn": "Thai"
+  },
+  {
+    "code": "TR",
+    "name": "Thổ Nhĩ Kỳ",
+    "nameEn": "Türkiye",
+    "nationalityEn": "Turkish"
+  },
+  {
+    "code": "SE",
+    "name": "Thụy Điển",
+    "nameEn": "Sweden",
+    "nationalityEn": "Swedish"
+  },
+  {
+    "code": "CH",
+    "name": "Thụy Sĩ",
+    "nameEn": "Switzerland",
+    "nationalityEn": "Swiss"
+  },
+  {
+    "code": "TL",
+    "name": "Timor-Leste",
+    "nameEn": "Timor-Leste",
+    "nationalityEn": "Timorese"
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "nameEn": "Togo",
+    "nationalityEn": "Togolese"
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "nameEn": "Tonga",
+    "nationalityEn": "Tongan"
+  },
+  {
+    "code": "KP",
+    "name": "Triều Tiên",
+    "nameEn": "North Korea",
+    "nationalityEn": "North Korean"
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad và Tobago",
+    "nameEn": "Trinidad and Tobago",
+    "nationalityEn": "Trinidadian or Tobagonian"
+  },
+  {
+    "code": "CN",
+    "name": "Trung Quốc",
+    "nameEn": "China",
+    "nationalityEn": "Chinese"
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "nameEn": "Tunisia",
+    "nationalityEn": "Tunisian"
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "nameEn": "Turkmenistan",
+    "nationalityEn": "Turkmen"
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "nameEn": "Tuvalu",
+    "nationalityEn": "Tuvaluan"
+  },
+  {
+    "code": "AU",
+    "name": "Úc",
+    "nameEn": "Australia",
+    "nationalityEn": "Australian"
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "nameEn": "Uganda",
+    "nationalityEn": "Ugandan"
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "nameEn": "Ukraine",
+    "nationalityEn": "Ukrainian"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "nameEn": "Uruguay",
+    "nationalityEn": "Uruguayan"
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "nameEn": "Uzbekistan",
+    "nationalityEn": "Uzbek"
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "nameEn": "Vanuatu",
+    "nationalityEn": "Ni-Vanuatu"
+  },
+  {
+    "code": "VA",
+    "name": "Vatican",
+    "nameEn": "Vatican City",
+    "nationalityEn": "Vatican"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "nameEn": "Venezuela",
+    "nationalityEn": "Venezuelan"
+  },
+  {
+    "code": "GB",
+    "name": "Vương quốc Anh",
+    "nameEn": "United Kingdom",
+    "nationalityEn": "British"
+  },
+  {
+    "code": "IT",
+    "name": "Ý",
+    "nameEn": "Italy",
+    "nationalityEn": "Italian"
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "nameEn": "Yemen",
+    "nationalityEn": "Yemeni"
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "nameEn": "Zambia",
+    "nationalityEn": "Zambian"
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "nameEn": "Zimbabwe",
+    "nationalityEn": "Zimbabwean"
+  }
+]
