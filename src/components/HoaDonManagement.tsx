@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react'
 import {
-  Search, Eye, CreditCard, Send, Trash2, X,
+  Search, Eye, CreditCard, Send, Trash2, X, Ban,
   FileText, TrendingUp, DollarSign, CheckCircle2,
   AlertCircle,
 } from 'lucide-react'
@@ -509,6 +509,19 @@ export default function HoaDonManagement() {
     else notify(res.message ?? 'Có lỗi xảy ra', 'error')
   }
 
+  const handleHuy = async (hd: HoaDonList) => {
+    const ok = await confirmDialog({
+      title: `Hủy hóa đơn ${hd.soHoaDon}?`,
+      html: `Căn hộ <b>${hd.maCanHo}</b> — tháng ${hd.thang}/${hd.nam}.<br/>Sau khi hủy bạn có thể tạo lại hóa đơn mới cho kỳ này.`,
+      confirmText: 'Hủy hóa đơn',
+      icon: 'warning',
+    })
+    if (!ok) return
+    const res = await hoaDonService.huy(hd.id)
+    if (res.success) { await notify('Hủy hóa đơn thành công', 'success'); load() }
+    else notify(res.message ?? 'Có lỗi xảy ra', 'error')
+  }
+
   // Stats
   const tongHoaDon = danhSach.length
   const tongPhaiThu = danhSach.reduce((s, h) => s + h.tongTien, 0)
@@ -672,6 +685,17 @@ export default function HoaDonManagement() {
                               className="rounded-lg p-1.5 text-orange-500 hover:bg-orange-50"
                             >
                               <Send className="size-4" />
+                            </button>
+                          )}
+
+                          {/* Hủy hóa đơn (chưa thanh toán đủ & chưa hủy) */}
+                          {(can('HOA_DON.XOA') || can('HOA_DON.PHAT_HANH')) && hd.trangThai !== 3 && hd.trangThai !== 5 && (
+                            <button
+                              onClick={() => handleHuy(hd)}
+                              title="Hủy hóa đơn"
+                              className="rounded-lg p-1.5 text-amber-500 hover:bg-amber-50"
+                            >
+                              <Ban className="size-4" />
                             </button>
                           )}
 
