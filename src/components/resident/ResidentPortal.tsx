@@ -1640,11 +1640,17 @@ function buildTransferMemo(chiTiet: any, hoVaTen?: string) {
     // Chỉ có 1 loại phí (dù có nhiều xe / nhiều dòng) -> Lấy đúng tên loại phí đó
     loaiPhiStr = uniqueTenPhis[0].split(' ').slice(0, 3).join(' ');
   } else if (uniqueTenPhis.length > 1) {
-    // Nếu có nhiều loại phí: nếu có phí gửi xe thì ưu tiên lấy PHI GUI XE, ngược lại lấy tên phí đầu tiên
+    // Nếu có cả điện & nước -> DIEN NUOC; nếu có phí gửi xe -> ưu tiên PHI GUI XE
+    const hasDien = uniqueTenPhis.some(p => p.includes('DIEN'));
+    const hasNuoc = uniqueTenPhis.some(p => p.includes('NUOC'));
     const phiGuiXe = uniqueTenPhis.find(p => p.includes('GUI XE') || p.includes('XE'));
-    loaiPhiStr = phiGuiXe
-      ? phiGuiXe.split(' ').slice(0, 3).join(' ')
-      : uniqueTenPhis[0].split(' ').slice(0, 2).join(' ');
+    if (hasDien && hasNuoc) {
+      loaiPhiStr = 'DIEN NUOC';
+    } else if (phiGuiXe) {
+      loaiPhiStr = phiGuiXe.split(' ').slice(0, 3).join(' ');
+    } else {
+      loaiPhiStr = uniqueTenPhis[0].split(' ').slice(0, 3).join(' ');
+    }
   } else {
     loaiPhiStr = 'PHI GUI XE';
   }
