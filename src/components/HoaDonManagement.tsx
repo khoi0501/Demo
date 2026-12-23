@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react'
 import {
-  Search, Eye, CreditCard, Send, Trash2, X, Ban,
+  Search, Eye, CreditCard, Send, Trash2, X,
   FileText, TrendingUp, DollarSign, CheckCircle2,
   AlertCircle,
 } from 'lucide-react'
@@ -502,23 +502,10 @@ export default function HoaDonManagement() {
   }
 
   const handleXoa = async (hd: HoaDonList) => {
-    const ok = await confirmDelete(`hóa đơn ${hd.soHoaDon}`, 'Chỉ xóa được hóa đơn ở trạng thái Nháp hoặc Đã hủy.')
+    const ok = await confirmDelete(`hóa đơn ${hd.soHoaDon}`, 'Chỉ xóa được hóa đơn ở trạng thái Nháp.')
     if (!ok) return
     const res = await hoaDonService.xoa(hd.id)
     if (res.success) { await notify('Xóa hóa đơn thành công', 'success'); load() }
-    else notify(res.message ?? 'Có lỗi xảy ra', 'error')
-  }
-
-  const handleHuy = async (hd: HoaDonList) => {
-    const ok = await confirmDialog({
-      title: `Hủy hóa đơn ${hd.soHoaDon}?`,
-      html: `Căn hộ <b>${hd.maCanHo}</b> — tháng ${hd.thang}/${hd.nam}.<br/>Sau khi hủy bạn có thể tạo lại hóa đơn mới cho kỳ này.`,
-      confirmText: 'Hủy hóa đơn',
-      icon: 'warning',
-    })
-    if (!ok) return
-    const res = await hoaDonService.huy(hd.id)
-    if (res.success) { await notify('Hủy hóa đơn thành công', 'success'); load() }
     else notify(res.message ?? 'Có lỗi xảy ra', 'error')
   }
 
@@ -688,19 +675,8 @@ export default function HoaDonManagement() {
                             </button>
                           )}
 
-                          {/* Hủy hóa đơn (chưa thanh toán đủ & chưa hủy) */}
-                          {(can('HOA_DON.XOA') || can('HOA_DON.PHAT_HANH')) && hd.trangThai !== 3 && hd.trangThai !== 5 && (
-                            <button
-                              onClick={() => handleHuy(hd)}
-                              title="Hủy hóa đơn"
-                              className="rounded-lg p-1.5 text-amber-500 hover:bg-amber-50"
-                            >
-                              <Ban className="size-4" />
-                            </button>
-                          )}
-
-                          {/* Xóa (Nháp hoặc Đã hủy) */}
-                          {can('HOA_DON.XOA') && (hd.trangThai === 0 || hd.trangThai === 5) && (
+                          {/* Xóa (chỉ hóa đơn Nháp) */}
+                          {can('HOA_DON.XOA') && hd.trangThai === 0 && (
                             <button
                               onClick={() => handleXoa(hd)}
                               title="Xóa"

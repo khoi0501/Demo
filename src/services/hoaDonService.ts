@@ -131,14 +131,6 @@ export const hoaDonService = {
     return res.json()
   },
 
-  async huy(id: number): Promise<{ success: boolean; message?: string }> {
-    const res = await fetch(`${API_BASE_URL}/api/hoadon/${id}/huy`, {
-      method: 'PATCH',
-      headers: getHeaders(),
-    })
-    return res.json()
-  },
-
   async xoa(id: number): Promise<{ success: boolean; message?: string }> {
     const res = await fetch(`${API_BASE_URL}/api/hoadon/${id}`, {
       method: 'DELETE',
