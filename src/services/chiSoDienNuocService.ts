@@ -129,15 +129,15 @@ const chiSoDienNuocService = {
   },
 
   async getDanhSachCanHo(): Promise<CanHo[]> {
-    // Lấy tất cả căn hộ đang hoạt động (trangThai=1), pageSize lớn để lấy hết
-    const res = await fetch(`${API_BASE_URL}/api/canho?pageSize=200&trangThai=1`, {
+    // Lấy tất cả căn hộ đang có người ở (trangThai=1: Đang ở, trangThai=2: Cho thuê), pageSize lớn để lấy hết
+    const res = await fetch(`${API_BASE_URL}/api/canho?pageSize=200`, {
       headers: getHeaders(),
     })
     const json = await res.json()
     if (!json.success) throw new Error(json.message || 'Lỗi khi tải danh sách căn hộ')
     // API canho trả về { data: { items: [...], totalRecords: N } }
-    const items = json.data?.items ?? json.data ?? []
-    return items as CanHo[]
+    const items = (json.data?.items ?? json.data ?? []) as CanHo[]
+    return items.filter((c) => c.trangThai === 1 || c.trangThai === 2)
   },
 }
 
