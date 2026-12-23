@@ -502,7 +502,7 @@ export default function HoaDonManagement() {
   }
 
   const handleXoa = async (hd: HoaDonList) => {
-    const ok = await confirmDelete(`hóa đơn ${hd.soHoaDon}`, 'Chỉ xóa được hóa đơn ở trạng thái Nháp.')
+    const ok = await confirmDelete(`hóa đơn ${hd.soHoaDon}`, 'Chỉ xóa được hóa đơn ở trạng thái Nháp hoặc Đã hủy.')
     if (!ok) return
     const res = await hoaDonService.xoa(hd.id)
     if (res.success) { await notify('Xóa hóa đơn thành công', 'success'); load() }
@@ -699,8 +699,8 @@ export default function HoaDonManagement() {
                             </button>
                           )}
 
-                          {/* Xóa */}
-                          {can('HOA_DON.XOA') && hd.trangThai === 0 && (
+                          {/* Xóa (Nháp hoặc Đã hủy) */}
+                          {can('HOA_DON.XOA') && (hd.trangThai === 0 || hd.trangThai === 5) && (
                             <button
                               onClick={() => handleXoa(hd)}
                               title="Xóa"
